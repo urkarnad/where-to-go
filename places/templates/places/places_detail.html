@@ -1,0 +1,17 @@
+{% extends "places/base.html" %}
+
+{% block content %}
+    <h1>About {{ place.name }}</h1>
+
+    <p><strong>Description: </strong> {{ place.description }} </p>
+    <p><strong>Type: </strong> {{ place.type }}</p>
+    <p><strong>Location: </strong> {{ place.location|default:"Secret place 👀" }}</p>
+    <p><strong>Rating: </strong>
+    {% for i in "12345"%}
+        {% if forloop.counter <= place.rating %}⭐{% endif %}
+    {% endfor %}
+    </p>
+
+
+<a href="{% url 'places:places_list' %}">Return to the list</a>
+{% endblock %}
