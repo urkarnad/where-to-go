@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Where to go App</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'CSS/styles.css' %}">
+</head>
+<body>
+
+<div class="header">
+    <a class="menu-item" href="{% url 'places:index' %}">Index</a>
+    <a class="menu-item" href="{% url 'places:add_place' %}">Add place</a>
+    <a class="menu-item" href="{% url 'places:places_list' %}">Places list</a>
+</div>
+
+    {% block content %}
+    {% endblock %}
+
+<div class="footer">
+    <p>&copy;Theodora 2025 Where to go?</p>
+</div>
+
+</body>
+</html>

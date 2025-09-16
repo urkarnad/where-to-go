@@ -1,0 +1,100 @@
+/* Загальні стилі */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #FFE5D9;
+    color: #6B4226;
+}
+
+h1, h2, h3 {
+    margin: 0 0 10px 0;
+}
+
+p {
+    margin: 5px 0;
+}
+
+/* Хедер */
+.header {
+    background-color: #FFB997;
+    padding: 15px;
+    display: flex;
+    gap: 20px;
+}
+
+.menu-item {
+    color: #6B4226;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.menu-item:hover {
+    color: #FF7F50;
+}
+
+/* Футер */
+.footer {
+    background-color: #FFB997;
+    color: #6B4226;
+    padding: 10px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* Кнопки */
+button {
+    background-color: #FF7F50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #FF6333;
+}
+
+/* Список місць */
+.places-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+}
+
+/* Прев’юшка місця */
+.place_preview {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(255, 180, 130, 0.3);
+    width: 250px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.place_preview:hover {
+    transform: scale(1.05);
+}
+
+.place-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Випадкове місце на головній */
+.title {
+    text-align: center;
+    margin-top: 20px;
+    color: #FF7F50;
+}
+

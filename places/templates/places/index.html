@@ -1,0 +1,17 @@
+{% extends "places/base.html" %}
+
+
+{% block content %}
+    <h1 class="title">Where to go?</h1>
+    <p>Here you can explore interesting places!</p>
+
+<form method="get">
+    <button type="submit" name="random_place" value="1">Press the button!</button>
+</form>
+
+{% if random_place %}
+    <h2>I recommend you to go tooo...</h2>
+    {% include 'places/preview.html' with place=random_place%}
+{% endif %}
+
+{% endblock %}

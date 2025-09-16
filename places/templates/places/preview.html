@@ -1,0 +1,12 @@
+{% load static %}
+<div class="place_preview">
+    <img src="{% static 'images/ayanami_rei.jpeg' %}" alt="{{ places.name }}" class="place-img">
+    <h3>{{ place.name }}</h3>
+    <p>{{ place.description|truncatewords:5 }}...</p>
+    <p>Location: {{ place.location|default:"Secret place..." }}</p>
+    <p>Rating:
+    {% for i in "12345"%}
+        {% if forloop.counter <= place.rating %}⭐{% endif %}
+    {% endfor %}
+    </p>
+</div>
